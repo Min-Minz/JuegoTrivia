@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark_1">#02053A</color>
+    <color name="bg_dark_2">#0A0F5A</color>
+    <color name="bg_dark_3">#111A78</color>
+
+    <color name="gold_border">#D4A017</color>
+    <color name="gold_soft">#F2C94C</color>
+
+    <color name="white_text">#FFFFFF</color>
+    <color name="light_text">#EAEAEA</color>
+    <color name="dark_text">#1E1E1E</color>
+
+    <color name="option_fill">#11175A</color>
+    <color name="option_fill_alt">#1A237E</color>
+
+    <color name="correct_green">#89A84A</color>
+    <color name="wrong_red">#A95C5C</color>
+</resources>
